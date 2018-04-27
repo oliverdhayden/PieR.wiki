@@ -12,18 +12,18 @@
 
 * To access the submenu, swipe right anywhere on the app or click the three horizontal lines on the top-left corner of the screen.
 * This submenu contains options to:
-    * Sign out 
+    * Sign out - Clears user log in
     * Upload Statements - The entire process will be detailed below
-    * Setting
+    * Setting - Enables push notifications and Resets all app data
     * About us
 
 ## Navigation - Main Menu
 
 * The main menu is displayed on the bottom of the screen. Contains the following views:
-    * Summary
-    * Statements
-    * Tagging
-    * Feedback
+    * Summary - Displays a pie-chart view
+    * Statements - 
+    * Tagging - 
+    * Feedback - 
 
 ## Uploading Statements
 
