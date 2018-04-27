@@ -1,5 +1,3 @@
-# Installation
-
 Building and running PieR requires:
 
 * IDE: Android Studio v3.1.1
