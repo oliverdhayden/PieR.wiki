@@ -7,7 +7,14 @@ Installation instructions:
 * Navigate to the folder user/&lt;username&gt;/AndroidStudioProjects
 * Git clone the project here
 * open Android Studio and open the projects (file > open > Pier)
-* The project 
+* The project will take some time to build.
+* You may be prompted to choose an SDK, choose Setup SDK and choose API 26
+* Then if the Gradle build has failed select try again.
+* If prompted to import Gradle Projects click OK.
+* The app should now be ready to run.
+* On the tool bar select Run> Run 'app' or click the green green arrow on the tool bar.
+* Choose the deployment target. Either set up an emulator or run the app on an emulator.
+
 
 
 Examiners only:
