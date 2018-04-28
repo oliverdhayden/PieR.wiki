@@ -1,9 +1,10 @@
-Building and running PieR requires:
+Requirements:
 
 * IDE: Android Studio v3.1.1
 * SDK: API 26 Android (Oreo), Build version: 27.0.3
 
 Installation instructions:
+
 * Navigate to the folder user/&lt;username&gt;/AndroidStudioProjects
 * Git clone the project here
 * open Android Studio and open the projects (file > open > Pier)
@@ -17,7 +18,7 @@ Installation instructions:
 * The app will now be ready to use.
 
 
-Examiners only:
+Examiners Instructions:
 
 * Amazon Web Service credentials will not be provided in the wiki, due to security reasons. A separate email will be sent to the project supervisor containing these.
 * SageMaker is disabled by default due to billing reasons. In order to start the service:
@@ -30,6 +31,15 @@ Examiners only:
     * Make sure the notebook instance is displaying 'InService'.
     * Select'Open' from PierAndroidML' list item.
     * Open 'pierandroid-prediction.ipynb'.
-    * In order 
-
+    * Select one of the preloaded user csv files by replacing the file name in the following block of code:
+    ```python
+    # Select from user-a, user-b, or user-c for testing purposes
+    # All csv files already preloaded onto notebook instance
+    expenses = pd.read_csv('user-a.csv', header=None, names=['daily_exp'])
+    display(expenses.head())
+    plt.plot(expenses)
+    plt.show()
+    ```
+    * Run the code.
+    * Make sure to click 'Stop' on the SageMaker dashboard, and delete all created models/endpoint configurations, after you're done.
 
