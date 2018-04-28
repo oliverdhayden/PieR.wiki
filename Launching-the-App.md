@@ -15,7 +15,7 @@
     * Sign out - Clears user log in
     * Upload Statements - The entire process will be detailed below
     * Setting - Enables push notifications and Resets all app data
-    * About us - Shows links to github repos
+    * About us - Shows links to our github repos
 
 ## Navigation - Main Menu
 
