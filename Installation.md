@@ -3,6 +3,12 @@ Building and running PieR requires:
 * IDE: Android Studio v3.1.1
 * SDK: API 26 Android (Oreo), Build version: 27.0.3
 
+Installation instructions:
+* Navigate to the folder user/<username>/AndroidStudioProjects
+* Git clone the project here
+* open Android Studio and open the projects (file > open > Pier)
+* The project 
+
 
 Examiners only:
 
