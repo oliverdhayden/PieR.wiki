@@ -15,15 +15,15 @@
     * Sign out - Clears user log in
     * Upload Statements - The entire process will be detailed below
     * Setting - Enables push notifications and Resets all app data
-    * About us
+    * About us - Shows links to github repos
 
 ## Navigation - Main Menu
 
 * The main menu is displayed on the bottom of the screen. Contains the following views:
-    * Summary - Displays a pie-chart view
-    * Statements - 
-    * Tagging - 
-    * Feedback - 
+    * Summary - Displays most recent month summary
+    * Statements - Displays month by month view of the bank statement
+    * Tagging - Allows the user to give categories to items in the bank statement.
+    * Feedback - This page is where the feedback from the machine learning algorithm would be displayed, however it is dummy data at the moment.
 
 ## Uploading Statements
 
