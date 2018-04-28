@@ -14,7 +14,7 @@ Installation instructions:
 * The app should now be ready to run.
 * On the tool bar select Run> Run 'app' or click the green green arrow on the tool bar.
 * Choose the deployment target. Either set up an emulator or run the app on an emulator.
-
+* The app will now be ready to use.
 
 
 Examiners only:
