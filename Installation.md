@@ -3,6 +3,9 @@ Building and running PieR requires:
 * IDE: Android Studio v3.1.1
 * SDK: API 26 Android (Oreo), Build version: 27.0.3
 
+Building instructions:
+* 
+
 
 Examiners only:
 
